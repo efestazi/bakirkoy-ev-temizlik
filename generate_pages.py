@@ -281,9 +281,9 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- SEO temel -->
-<title>{name} Ev Temizliği | 1+1, 2+1, 3+1 Daire Temizliği | Bakırköy Hijyen</title>
-<meta name="description" content="{name} ev temizliği: 1+1, 2+1, 3+1 daireler için eşyalı, boş ve inşaat sonrası temizlik. {highlights} ve tüm {name} mahalleleri. Aynı gün hizmet. 0544 517 70 90">
-<meta name="keywords" content="{name_lower} ev temizliği, {name_lower} daire temizliği, {name_lower} eşyalı ev temizliği, {name_lower} boş ev temizliği, {name_lower} inşaat sonrası temizlik, {name_lower} 1+1 ev temizliği, {name_lower} 2+1 ev temizliği, {name_lower} 3+1 ev temizliği, {highlights_lower} ev temizliği">
+<title>{name} Ev ve Ofis Temizliği | 0544 517 70 90</title>
+<meta name="description" content="{name} ev ve ofis temizliği: 1+1, 2+1, 3+1 daireler için eşyalı, boş ve inşaat sonrası temizlik; ofis ve işyeri temizliği. {highlights} ve tüm {name} mahalleleri. Aynı gün hizmet. 0544 517 70 90">
+<meta name="keywords" content="{name_lower} ev temizliği, {name_lower} ofis temizliği, {name_lower} ev ve ofis temizliği, {name_lower} işyeri temizliği, {name_lower} daire temizliği, {name_lower} eşyalı ev temizliği, {name_lower} boş ev temizliği, {name_lower} inşaat sonrası temizlik, {name_lower} 1+1 ev temizliği, {name_lower} 2+1 ev temizliği, {name_lower} 3+1 ev temizliği, {highlights_lower} ev temizliği">
 <meta name="author" content="Bakırköy Hijyen Temizlik Hizmetleri">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{base}/{slug}-ev-temizligi">
@@ -291,8 +291,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="{name} Ev Temizliği — Bakırköy Hijyen">
-<meta property="og:description" content="{name} ev ve daire temizliği: eşyalı, boş, inşaat sonrası. Aynı gün hizmet. 0544 517 70 90">
+<meta property="og:title" content="{name} Ev ve Ofis Temizliği | 0544 517 70 90">
+<meta property="og:description" content="{name} ev ve ofis temizliği: eşyalı, boş, inşaat sonrası ve ofis. Aynı gün hizmet. 0544 517 70 90">
 <meta property="og:url" content="{base}/{slug}-ev-temizligi">
 <meta property="og:site_name" content="Bakırköy Hijyen">
 
@@ -315,7 +315,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <script type="application/ld+json">
 {{
   "@context": "https://schema.org",
-  "@type": "HouseCleaningService",
+  "@type": "CleaningService",
   "name": "Bakırköy Hijyen Temizlik Hizmetleri",
   "alternateName": "Bakırköy Hijyen",
   "@id": "{base}/{slug}-ev-temizligi",
@@ -360,11 +360,12 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   }},
   "hasOfferCatalog": {{
     "@type": "OfferCatalog",
-    "name": "{name} Ev Temizlik Hizmetleri",
+    "name": "{name} Ev ve Ofis Temizlik Hizmetleri",
     "itemListElement": [
       {{"@type":"Offer","itemOffered":{{"@type":"Service","name":"{name} Eşyalı Ev Temizliği"}}}},
       {{"@type":"Offer","itemOffered":{{"@type":"Service","name":"{name} Boş Ev Temizliği"}}}},
-      {{"@type":"Offer","itemOffered":{{"@type":"Service","name":"{name} İnşaat Sonrası Temizlik"}}}}
+      {{"@type":"Offer","itemOffered":{{"@type":"Service","name":"{name} İnşaat Sonrası Temizlik"}}}},
+      {{"@type":"Offer","itemOffered":{{"@type":"Service","name":"{name} Ofis Temizliği"}}}}
     ]
   }}
 }}
@@ -385,7 +386,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     {{
       "@type": "ListItem",
       "position": 2,
-      "name": "{name} Ev Temizliği",
+      "name": "{name} Ev ve Ofis Temizliği",
       "item": "{base}/{slug}-ev-temizligi"
     }}
   ]
@@ -430,7 +431,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   <div class="container">
     <a href="/">Ana Sayfa</a>
     <span>›</span>
-    <span>{name} Ev Temizliği</span>
+    <span>{name} Ev ve Ofis Temizliği</span>
   </div>
 </nav>
 
@@ -438,15 +439,15 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <section class="hero hero-ilce">
   <div class="container hero-inner">
     <div class="hero-content">
-      <span class="badge">⭐ 4.9 / 5 · {name} {review_count}+ ev</span>
-      <h1>{loc_gen} <span class="accent">Ev ve Daire</span> Temizlik Uzmanı</h1>
+      <span class="badge">⭐ 4.9 / 5 · {name} {review_count}+ müşteri</span>
+      <h1>{loc_gen} <span class="accent">Ev ve Ofis</span> Temizlik Uzmanı</h1>
       <p class="lead">{intro}</p>
 
       <div class="hero-cta">
         <a href="tel:+905445177090" class="btn btn-primary btn-lg">
           📞 Hemen Ara: 0544 517 70 90
         </a>
-        <a href="https://wa.me/905445177090?text=Merhaba,%20{name}%27{loc_apostrophe}%20evim%20için%20ev%20temizliği%20bilgisi%20almak%20istiyorum" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
+        <a href="https://wa.me/905445177090?text=Merhaba,%20{name}%27{loc_apostrophe}%20ev%20ve%20ofis%20temizliği%20için%20bilgi%20almak%20istiyorum" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">
           💬 WhatsApp'tan Yaz
         </a>
       </div>
@@ -454,7 +455,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
       <div class="hero-trust">
         <div class="trust-item">
           <strong>{review_count}+</strong>
-          <span>Temizlenen Ev</span>
+          <span>Ev ve Ofis</span>
         </div>
         <div class="trust-item">
           <strong>10+</strong>
@@ -473,7 +474,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
     <div class="hero-card">
       <h3>⚡ {name} İçin Anında Fiyat</h3>
-      <p>Oda sayısı (1+1, 2+1, 3+1) ve evin durumu yeterli. 2 dakikada teklif.</p>
+      <p>Ev için oda sayısı, ofis için metrekare yeterli. 2 dakikada teklif.</p>
       <a href="tel:+905445177090" class="btn btn-primary btn-block">📞 0544 517 70 90</a>
       <a href="https://wa.me/905445177090" class="btn btn-whatsapp btn-block" target="_blank" rel="noopener">💬 WhatsApp'tan Yaz</a>
       <div class="hero-card-foot">
@@ -490,11 +491,11 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   <div class="container">
     <div class="section-head">
       <span class="kicker">{name_upper} HİZMETLERİMİZ</span>
-      <h2>{loc} Her Duruma Uygun Ev Temizliği</h2>
-      <p>{name}'{loc_apostrophe} eşyalı, boş ve inşaat sonrası ev temizliğinde uzman ekibimizle hizmet veriyoruz.</p>
+      <h2>{loc} Ev ve Ofis Temizliği</h2>
+      <p>{name}'{loc_apostrophe} ev ve ofis temizliğinde uzman ekibimizle hizmet veriyoruz.</p>
     </div>
 
-    <div class="services-grid services-grid-3">
+    <div class="services-grid services-grid-2">
       <article class="service-card featured">
         <div class="service-badge">EN POPÜLER</div>
         <div class="service-icon">🛋️</div>
@@ -539,6 +540,21 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
         </ul>
         <a href="tel:+905445177090" class="service-cta">Fiyat öğren →</a>
       </article>
+
+      <article class="service-card featured">
+        <div class="service-badge">İŞYERİ</div>
+        <div class="service-icon">🏢</div>
+        <h3>{name} Ofis Temizliği</h3>
+        <p>Ofis, büro ve işyerleri için düzenli veya tek seferlik temizlik.</p>
+        <ul>
+          <li>Masa, dolap + yüzey silimi</li>
+          <li>Mutfak / çay ocağı</li>
+          <li>WC + lavabo dezenfeksiyonu</li>
+          <li>Zemin ve cam temizliği</li>
+          <li>Mesai dışı / hafta sonu hizmet</li>
+        </ul>
+        <a href="tel:+905445177090" class="service-cta">Fiyat öğren →</a>
+      </article>
     </div>
   </div>
 </section>
@@ -549,7 +565,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     <div class="section-head">
       <span class="kicker">{name_upper} MAHALLELERİ</span>
       <h2>{loc_gen} Her Mahallesinde</h2>
-      <p>{name}'{loc_apostrophe} {mahalle_count} mahallede ev ve daire temizliği.</p>
+      <p>{name}'{loc_apostrophe} {mahalle_count} mahallede ev ve ofis temizliği.</p>
     </div>
 
     <div class="areas-grid">
@@ -582,7 +598,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     <div class="section-head">
       <span class="kicker">DİĞER İLÇELERİMİZ</span>
       <h2>Yakın İlçelerde de Hizmet</h2>
-      <p>Bakırköy merkezli, İstanbul'un 11 ilçesinde ev temizliği.</p>
+      <p>Bakırköy merkezli, İstanbul'un 11 ilçesinde ev ve ofis temizliği.</p>
     </div>
     <div class="areas-grid">
 {cross_links_html}
@@ -594,8 +610,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <section id="iletisim" class="section section-cta">
   <div class="container">
     <div class="cta-box">
-      <h2>{name} Ev Temizliği İçin Hemen Görüşelim</h2>
-      <p>Oda sayısı (1+1, 2+1, 3+1) ve evin durumu yeterli. 2 dakikada teklif.</p>
+      <h2>{name} Ev ve Ofis Temizliği İçin Hemen Görüşelim</h2>
+      <p>Ev için oda sayısı, ofis için metrekare yeterli. 2 dakikada teklif.</p>
       <div class="cta-buttons">
         <a href="tel:+905445177090" class="btn btn-primary btn-lg">📞 0544 517 70 90</a>
         <a href="https://wa.me/905445177090" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener">💬 WhatsApp'tan Yaz</a>
@@ -614,7 +630,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
           <span class="logo-icon">🧹</span>
           <span class="logo-text">Bakırköy <span>Hijyen</span></span>
         </div>
-        <p>Bakırköy merkezli, İstanbul'un 11 ilçesinde ev temizliği.</p>
+        <p>Bakırköy merkezli, İstanbul'un 11 ilçesinde ev ve ofis temizliği.</p>
       </div>
       <div>
         <h4>Hizmetler</h4>
@@ -622,6 +638,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
           <li><a href="/#hizmetler">Eşyalı Ev Temizliği</a></li>
           <li><a href="/#hizmetler">Boş Ev Temizliği</a></li>
           <li><a href="/#hizmetler">İnşaat Sonrası Temizlik</a></li>
+          <li><a href="/#hizmetler">Ofis Temizliği</a></li>
         </ul>
       </div>
       <div>
