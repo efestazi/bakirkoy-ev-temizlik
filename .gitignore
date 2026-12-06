@@ -1,0 +1,21 @@
+# Vercel
+.vercel
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Yedek dosyalar
+*.bak
+*~
+
+.vercel
+.env*
