@@ -4,7 +4,7 @@ Kullanım: python generate_pages.py
 """
 import os
 
-BASE_URL = "https://bakirkoy-ev-temizlik.vercel.app"
+BASE_URL = "https://bakirkoyevtemizligi.com"
 
 OUTPUT_DIR = os.path.dirname(os.path.abspath(__file__))
 
