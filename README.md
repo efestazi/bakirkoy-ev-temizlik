@@ -27,3 +27,11 @@ python generate_pages.py
 ## Deploy
 
 GitHub `main` dalına push → Vercel otomatik deploy eder.
+
+## Arama motoru bildirimi (IndexNow)
+
+Bing / Yandex için IndexNow anahtar dosyası: `da2f22e0cd34aa44645f3abadf2bcfef.txt` (silmeyin). Büyük bir içerik değişikliğinden sonra
+yayın bittikten sonra şu adrese site haritasındaki URL'ler gönderilebilir: `https://api.indexnow.org/indexnow`
+(gövde: `{"host":"bakirkoyevtemizligi.com","key":"da2f22e0cd34aa44645f3abadf2bcfef","keyLocation":"https://bakirkoyevtemizligi.com/da2f22e0cd34aa44645f3abadf2bcfef.txt","urlList":[...]}`).
+Google için Search Console + `sitemap.xml` kullanılır. Sayfalarda puan/yorum şeması (AggregateRating) kullanılmaz —
+gerçek Google yorumları gelmeden eklenmemeli.
