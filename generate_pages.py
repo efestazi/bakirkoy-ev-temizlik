@@ -436,7 +436,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <section class="hero hero-ilce">
   <div class="container hero-inner">
     <div class="hero-content">
-      <span class="badge">⭐ 4.9 / 5 · {name} {review_count}+ müşteri</span>
+      <span class="badge">✓ {name} · Aynı gün hizmet · Ücretsiz fiyat teklifi</span>
       <h1>{loc_gen} <span class="accent">Ev ve Ofis</span> Temizlik Uzmanı</h1>
       <p class="lead">{intro}</p>
 
@@ -451,8 +451,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
       <div class="hero-trust">
         <div class="trust-item">
-          <strong>{review_count}+</strong>
-          <span>Ev ve Ofis</span>
+          <strong>Ücretsiz</strong>
+          <span>Fiyat Teklifi</span>
         </div>
         <div class="trust-item">
           <strong>10+</strong>
@@ -567,24 +567,6 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
     <div class="areas-grid">
 {mahalleler_html}
-    </div>
-  </div>
-</section>
-
-<!-- Yorum -->
-<section class="section">
-  <div class="container container-narrow">
-    <div class="section-head">
-      <span class="kicker">{name_upper} YORUMU</span>
-      <h2>{name}'{loc_apostrophe} Bir Ev Sahibi</h2>
-    </div>
-    <div class="review review-single">
-      <div class="stars">⭐⭐⭐⭐⭐</div>
-      <p>"{review_text}"</p>
-      <div class="review-author">
-        <strong>{review_author}</strong>
-        <span>{review_location}</span>
-      </div>
     </div>
   </div>
 </section>
