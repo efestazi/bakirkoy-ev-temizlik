@@ -618,6 +618,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
           <li><a href="/#hizmetler">Boş Ev Temizliği</a></li>
           <li><a href="/#hizmetler">İnşaat Sonrası Temizlik</a></li>
           <li><a href="/#hizmetler">Ofis Temizliği</a></li>
+          <li><a href="https://bakirkoyapartmantemizlik.com/">Apartman ve Merdiven Temizliği →</a></li>
         </ul>
       </div>
       <div>
