@@ -294,6 +294,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <meta property="og:title" content="{name} Ev ve Ofis Temizliği | 0544 517 70 90">
 <meta property="og:description" content="{name} ev ve ofis temizliği: eşyalı, boş, inşaat sonrası ve ofis. Aynı gün hizmet. 0544 517 70 90">
 <meta property="og:url" content="{base}/{slug}-ev-temizligi">
+<meta property="og:image" content="https://bakirkoyevtemizligi.com/og-image.jpg">
 <meta property="og:site_name" content="Bakırköy Hijyen">
 
 <!-- Geo tags -->
@@ -316,6 +317,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 {{
   "@context": "https://schema.org",
   "@type": "CleaningService",
+  "image": "https://bakirkoyevtemizligi.com/og-image.jpg",
   "name": "Bakırköy Hijyen Temizlik Hizmetleri",
   "alternateName": "Bakırköy Hijyen",
   "@id": "{base}/{slug}-ev-temizligi",
@@ -353,11 +355,6 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   "areaServed": [
     {areaServed}
   ],
-  "aggregateRating": {{
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "{review_count}"
-  }},
   "hasOfferCatalog": {{
     "@type": "OfferCatalog",
     "name": "{name} Ev ve Ofis Temizlik Hizmetleri",
@@ -712,7 +709,7 @@ def main():
             side=ilce["side"],
             loc=ilce["loc"],
             loc_gen=ilce["loc_gen"],
-            loc_apostrophe=loc_apostrophe,
+            loc_apostrophe=ilce["loc"].split("'", 1)[1],
             intro=ilce["intro"],
             lat=ilce["geo"][0],
             lon=ilce["geo"][1],
